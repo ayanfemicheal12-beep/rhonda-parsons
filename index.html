@@ -306,6 +306,29 @@ footer{padding:50px 60px 28px;border-top:1px solid rgba(255,255,255,.05)}
   .books-grid{grid-template-columns:1fr}
   .audio-stats{grid-template-columns:1fr 1fr}
 }
+
+/* SHOP PRODUCTS */
+.shop-products-head{text-align:center;margin:90px 0 40px}
+.shop-products-head h3{font-family:'Dancing Script',cursive;font-size:2.2rem;color:#fff;margin-bottom:8px}
+.shop-products-head p{font-family:'Cormorant Garamond',serif;font-style:italic;color:rgba(255,255,255,.45);font-size:1.05rem}
+.shop-products{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.product-card{display:flex;flex-direction:column;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.07);text-decoration:none;color:#fff;overflow:hidden;transition:transform .5s cubic-bezier(.25,.46,.45,.94),border-color .5s,box-shadow .5s;will-change:transform}
+.product-card:hover{transform:translateY(-8px);border-color:rgba(244,167,185,.35);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.product-img{position:relative;aspect-ratio:4/5;background:linear-gradient(160deg,rgba(244,167,185,.35),rgba(58,155,155,.35));overflow:hidden}
+.product-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.25,.46,.45,.94)}
+.product-card:hover .product-img img{transform:scale(1.05)}
+.product-img .pi-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center;font-family:'Dancing Script',cursive;font-size:1.6rem;color:#fff}
+.product-img img+.pi-fallback{display:none}
+.product-type{position:absolute;top:12px;left:12px;background:rgba(10,14,26,.75);backdrop-filter:blur(6px);padding:6px 10px;font-family:'Josefin Sans',sans-serif;font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink)}
+.product-body{padding:22px 20px 24px;display:flex;flex-direction:column;flex:1}
+.product-title{font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.3;margin-bottom:8px}
+.product-desc{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.95rem;color:rgba(255,255,255,.45);line-height:1.6;margin-bottom:18px;flex:1}
+.product-foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.07);padding-top:14px}
+.product-price{font-family:'Josefin Sans',sans-serif;font-size:.8rem;letter-spacing:.08em;color:var(--teal)}
+.product-buy{font-family:'Josefin Sans',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:#fff}
+@media(max-width:1100px){.shop-products{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){#shop{padding:80px 24px!important}.shop-intro-grid{grid-template-columns:1fr!important;gap:30px!important}}
+@media(max-width:560px){.shop-products{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -604,7 +627,7 @@ footer{padding:50px 60px 28px;border-top:1px solid rgba(255,255,255,.05)}
       <h2 class="section-title" style="text-align:center;">Rhonda's <em>Sanctuary Shop</em></h2>
       <p class="section-sub" style="text-align:center;max-width:560px;margin:0 auto;">Poetry transformed into visual art. Instant digital downloads you can print, frame, and treasure forever.</p>
     </div>
-    <div class="reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;max-width:900px;margin:0 auto;">
+    <div class="reveal shop-intro-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;max-width:900px;margin:0 auto;">
       <div style="padding:50px 40px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.07);text-align:center;position:relative;overflow:hidden;">
         <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--rose),var(--teal));"></div>
         <div style="font-size:3rem;margin-bottom:20px;">🎨</div>
@@ -639,6 +662,61 @@ footer{padding:50px 60px 28px;border-top:1px solid rgba(255,255,255,.05)}
           <span style="color:var(--teal);">→</span>
         </a>
       </div>
+    </div>
+  
+    <div class="shop-products-head reveal">
+      <h3>Featured Pieces</h3>
+      <p>Instant digital downloads. Buy today, print or begin tonight.</p>
+    </div>
+    <div class="shop-products reveal">
+      <a class="product-card" href="https://rhondawrites.gumroad.com/l/rootedinloveslight" target="_blank" rel="noopener">
+        <div class="product-img">
+          <img src="https://public-files.gumroad.com/6ffz0q5a9crud398nuu6br4obwxa" alt="Rooted in Love's Light by Rhonda Parsons" loading="lazy" onerror="this.remove()">
+          <div class="pi-fallback">Rooted in Love's Light</div>
+          <span class="product-type">Printable Art</span>
+        </div>
+        <div class="product-body">
+          <div class="product-title">Rooted in Love's Light</div>
+          <div class="product-desc">A poetry art piece as a high-resolution 8&quot; × 10&quot; print, ready to print at home or professionally.</div>
+          <div class="product-foot"><span class="product-price">From $6.99</span><span class="product-buy">Buy Now →</span></div>
+        </div>
+      </a>
+      <a class="product-card" href="https://rhondawrites.gumroad.com/l/setyourclockstolove" target="_blank" rel="noopener">
+        <div class="product-img">
+          <img src="https://public-files.gumroad.com/2k2vur55v6pvqgp9kl0hwuct0o5s" alt="Set Your Clocks to Love by Rhonda Parsons" loading="lazy" onerror="this.remove()">
+          <div class="pi-fallback">Set Your Clocks to Love</div>
+          <span class="product-type">Printable Art</span>
+        </div>
+        <div class="product-body">
+          <div class="product-title">Set Your Clocks to Love</div>
+          <div class="product-desc">Poetry-inspired wall art in a large 16&quot; × 20&quot; high-resolution file to print and frame.</div>
+          <div class="product-foot"><span class="product-price">From $24</span><span class="product-buy">Buy Now →</span></div>
+        </div>
+      </a>
+      <a class="product-card" href="https://rhondawrites.gumroad.com/l/auroragratitudejourney" target="_blank" rel="noopener">
+        <div class="product-img">
+          <img src="https://public-files.gumroad.com/ogqogn67ppqf9om7xknuo9km6skm" alt="The Aurora Gratitude Journey by Rhonda Parsons" loading="lazy" onerror="this.remove()">
+          <div class="pi-fallback">The Aurora Gratitude Journey</div>
+          <span class="product-type">PDF Workbook</span>
+        </div>
+        <div class="product-body">
+          <div class="product-title">The Aurora Gratitude Journey</div>
+          <div class="product-desc">Seven stages of reflection on gratitude, with essays, prompts, journaling space and nature-based practices.</div>
+          <div class="product-foot"><span class="product-price">From $9</span><span class="product-buy">Buy Now →</span></div>
+        </div>
+      </a>
+      <a class="product-card" href="https://rhondawrites.gumroad.com/l/sevendaysofwonder" target="_blank" rel="noopener">
+        <div class="product-img">
+          <img src="https://public-files.gumroad.com/iiyq3t6lzj4wswxttlc0mbhon3hr" alt="7 Days of Wonder by Rhonda Parsons" loading="lazy" onerror="this.remove()">
+          <div class="pi-fallback">7 Days of Wonder</div>
+          <span class="product-type">PDF Workbook</span>
+        </div>
+        <div class="product-body">
+          <div class="product-title">7 Days of Wonder</div>
+          <div class="product-desc">Seven guided reflections and journaling prompts to help you rediscover the wonder of your own existence.</div>
+          <div class="product-foot"><span class="product-price">From $7</span><span class="product-buy">Buy Now →</span></div>
+        </div>
+      </a>
     </div>
   </div>
 </section>
